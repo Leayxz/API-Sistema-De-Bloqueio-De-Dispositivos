@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Bloqueio De Dispositivos </title>
+</head>
+<body style = "text-align: center">
+    <h1> Sistema De Bloqueio De Dispositivos <br> Apenas Dois Dispositivos Por Usuário </h1>
+
+    <form id = "formcadastro">
+        <label for = "email"> Cadastre Um Email: </label> <br>
+        <input id = "email" name = "email" type = "email" title = "Digite Um Email Válido!" required> <br>
+
+        <label for = "senha"> Cadastre Uma Senha: </label> <br>
+        <input id = "senha" name = "senha" type = "password" title = "Digite Uma Senha Válida!" required> <br><br>
+
+        <button type = "submit"> Cadastrar </button> <br><br>
+    </form>
+
+    <form action = "/login" method = "get">
+        <button type = "submit"> Fazer Login </button>
+    </form>
+
+    <script src = "/_Services.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "name": "02_netflixbloqueios",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc && xcopy _FrontEnd CompiladoJS\\_FrontEnd /E /I /Y"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/pg": "^8.15.4",
+    "argon2": "^0.43.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "jose": "^6.0.12",
+    "pg": "^8.16.3",
+    "zod": "^4.0.14"
+  }
+}
